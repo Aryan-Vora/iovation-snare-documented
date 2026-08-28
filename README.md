@@ -297,35 +297,7 @@ Complete reference for observed fields collected by the IGLOO fingerprinting sys
 | `BAERR` | BA error | If BA fails | Error message |
 
 ## Notes
-
-### Field Count by Category
-- **Tokens/Session**: ~7 fields
-- **Timing**: ~3 fields
-- **Version**: ~5 fields
-- **Browser Detection**: ~8 fields
-- **Client Hints**: ~13 fields
-- **Hardware/Display**: ~6 fields
-- **WebGL**: ~5 fields
-- **Canvas**: ~4 fields
-- **Audio**: ~2 fields
-- **Plugins/Features**: ~3 fields
-- **Language**: ~3 fields
-- **Location**: ~3 fields
-- **Private Browsing**: ~3 fields
-- **WebRTC**: ~5 fields
-- **WebSocket**: ~2 fields
-- **Sensors**: ~4 fields
-- **Behavioral (Keyboard)**: ~5 fields
-- **Behavioral (Mouse)**: ~4 fields
-- **Behavioral (Touch)**: ~3 fields
-- **Behavioral (Scroll)**: ~2 fields
-- **RDD**: ~2 fields
-- **Server Headers**: ~5 fields
-- **Integration**: ~5 fields
-- **Errors**: ~10+ fields
-- **BA Integration**: ~4 fields
-
-**Total: ~100+ possible fields** (not all present in every blackbox they're usually blank. In the sites I looked at they didn't have the keylogging parts saved.)
+There's a total of over 100 possible fields but not all are usually present in every blackbox. In the sites I looked at they didn't have the keylogging parts saved. From my testing it looked like you'd either get 30-40 or the typical 60 fields. I never had any blackbox collect more than 60 fields in my testing and there's a character limit on it so I doubt this version at least is supposed to collect all fields (might be in progress code for a future version). 
 
 ### Typical Blackbox Size
 - Minimum (early capture): ~30-40 fields, ~1500 chars and probably blocked
